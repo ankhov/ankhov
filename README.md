@@ -1,20 +1,21 @@
-![ankhov — moonlit mountain ridges in monochrome ASCII](./banner.png)
+![ankhov — a moonlit mountain pass drawn in ASCII](./banner.png)
 
-Undergraduate at NRNU MEPhI. I study thermodynamic models of binary non-electrolyte solutions and build tools for working with experimental data.
+**NRNU MEPhI** · physical chemistry / scientific computing
 
-**ru / en / 中文 / fr / es** · [Telegram channel](https://t.me/ankhovv)
+I study how binary liquids behave when mixed. I also build tools for a different kind of measurement: watching what happens to a packet on its way across a network.
 
-## `/research`
+### 01 / CurvativeParameter
 
-[**CurvativeParameter**](https://github.com/ankhov/CurvativeParameter) fits the two parameters of the Margules model to experimental excess Gibbs energy data. Pick a mixture and temperature to explore an isotherm, or compare five optimization methods on your own measurements.
+Fit a two-parameter Margules model to experimental excess Gibbs energy data. Compare five optimizers on the same isotherm and see where the fitted curve drifts from the measurements.
 
-## `/development`
+![Python](https://img.shields.io/badge/Python-345F81?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-185741?style=flat-square&logo=django&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-395580?style=flat-square&logo=numpy&logoColor=white)　[Explore the model ↗](https://github.com/ankhov/CurvativeParameter)
 
-[**Network Diagnostics Engine**](https://github.com/ankhov/NDE) tracks latency, jitter and packet loss in a desktop dashboard. A Go core stores measurements locally in SQLite, with a React and TypeScript interface.
+### 02 / Network Diagnostics Engine
 
-[**Fraud Detection Dashboard**](https://github.com/ankhov/ML_fraud-detection-dashboard) scores transactions by fraud risk and provides an interactive dashboard for investigating suspicious activity.
+A desktop network monitor in a single binary. Follow latency, jitter and packet loss live, then trace the route to a host. Measurements stay in a local SQLite database.
 
-I also build Telegram bots and automation tools, and I’m interested in security auditing.
+![Go](https://img.shields.io/badge/Go-14697A?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-295A86?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-245C69?style=flat-square&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-384E69?style=flat-square&logo=sqlite&logoColor=white)　[Explore the engine ↗](https://github.com/ankhov/NDE)
 
+---
 
-
+[Telegram ↗](https://t.me/ankhovv)　·　ru / en / 中文 / fr / es
