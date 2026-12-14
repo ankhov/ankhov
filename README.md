@@ -1,4 +1,4 @@
-![ankhov — a moonlit mountain pass drawn in ASCII](./banner.png)
+![ankhov — a moonlit mountain pass drawn in ASCII](./banner.gif)
 
 **NRNU MEPhI** · physical chemistry / scientific computing
 
