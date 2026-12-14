@@ -6,6 +6,7 @@ I study how binary liquids behave when mixed. I also build tools for a different
 
 ### 01 / CurvativeParameter
 
+![CurvativePArameter - How it works](./CP-intro-GIF.gif)
 Fit a two-parameter Margules model to experimental excess Gibbs energy data. Compare five optimizers on the same isotherm and see where the fitted curve drifts from the measurements.
 
 ![Python](https://img.shields.io/badge/Python-345F81?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-185741?style=flat-square&logo=django&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-395580?style=flat-square&logo=numpy&logoColor=white)　[Explore the model ↗](https://github.com/ankhov/CurvativeParameter)
