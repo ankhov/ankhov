@@ -1,22 +1,29 @@
-![ankhov — a moonlit mountain pass drawn in ASCII](./banner.gif)
+[![ankhov — moving light over an ASCII mountain pass](./pass.gif)](https://ankhov.github.io/)
 
-**NRNU MEPhI** · physical chemistry / scientific computing
+## Nikita Udaloy · ankhov
 
-I study how binary liquids behave when mixed. I also build tools for a different kind of measurement: watching what happens to a packet on its way across a network.
+I study physical chemistry at NRNU MEPhI and write software for scientific computing. Two questions behind my projects are *where does the curve miss the measurements?* and *where does the network slow down?*
 
-### 01 / CurvativeParameter
+[**Interactive portfolio ↗**](https://ankhov.github.io/)　·　[Telegram channel ↗](https://t.me/ankhovv)
 
-![CurvativePArameter - How it works](./Curvative-Parameter-ASCII.gif)
-Fit a two-parameter Margules model to experimental excess Gibbs energy data. Compare five optimizers on the same isotherm and see where the fitted curve drifts from the measurements.
+### 01　[CurvativeParameter](https://github.com/ankhov/CurvativeParameter)
 
-![Python](https://img.shields.io/badge/Python-345F81?style=flat-square&logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-185741?style=flat-square&logo=django&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-395580?style=flat-square&logo=numpy&logoColor=white)　[Explore the model ↗](https://github.com/ankhov/CurvativeParameter)
+Fit the two-parameter Margules model to excess Gibbs energy data for binary mixtures. Compare five optimizers on the same isotherm and inspect the residuals at each composition.
 
-### 02 / Network Diagnostics Engine
+[![Illustration with synthetic data. A curve approaches the observations on the left. The final residuals appear on the right.](./fit.gif)](https://ankhov.github.io/#research)
 
-A desktop network monitor in a single binary. Follow latency, jitter and packet loss live, then trace the route to a host. Measurements stay in a local SQLite database.
+`Python`　`Django`　`NumPy`　·　[Rotate the model ↗](https://ankhov.github.io/#research)
 
-![Go](https://img.shields.io/badge/Go-14697A?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-295A86?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-245C69?style=flat-square&logo=react&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-384E69?style=flat-square&logo=sqlite&logoColor=white)　[Explore the engine ↗](https://github.com/ankhov/NDE)
+### 02　[Network Diagnostics Engine](https://github.com/ankhov/NDE)
+
+A desktop app for tracking latency, jitter and packet loss. Trace a route to a host and review past measurements in a local SQLite database.
+
+[![Simulated network data. A packet travels through four hops beside a rolling latency graph.](./route.gif)](https://github.com/ankhov/NDE)
+
+`Go`　`TypeScript`　`React`　`SQLite`　·　[Explore the engine ↗](https://github.com/ankhov/NDE)
 
 ---
 
-[Telegram ↗](https://t.me/ankhovv)　·　ru / en / 中文 / fr / es
+Both animations use simulated data. For the interactive versions, visit [the project gallery](https://ankhov.github.io/#projects).
+
+`ru / en / 中文 / fr / es`
