@@ -18,10 +18,12 @@ In high school, my team and I collected measurements from published papers. I im
 
 ### 02　[Network Diagnostics Engine](https://github.com/ankhov/NDE)
 
-I built a desktop app to see when a connection slows down. A Go scheduler runs the checks, SQLite keeps the history, and a React dashboard receives updates through Wails.
+When a connection drops for ten seconds, the first thing I want to know is what else failed at the same time. I built NDE for Windows to compare DNS, TCP, HTTP and ICMP checks across hosts and see when each service recovered.
+
+The Go scheduler records each result in SQLite. In the React and Wails desktop app, I can filter the history by host and time, inspect error codes and copy the matching rows as CSV.
 
 [![NDE dashboard with two peaks in round-trip time, rendered with synthetic measurements](./nde-dashboard.png)](https://github.com/ankhov/NDE)
 
-*Dashboard preview with 60 simulated measurements.* The average round trip is 24.5 ms, but the first spike reaches about 70 ms.
+*Earlier dashboard · 60 simulated measurements.* The average round trip is 24.5 ms, but the first spike reaches about 70 ms.
 
-[Build NDE](https://github.com/ankhov/NDE#build-from-source)　·　[Go scheduler](https://github.com/ankhov/NDE/blob/main/internal/scheduler/scheduler.go)　·　[Dashboard source](https://github.com/ankhov/NDE/blob/main/frontend/src/features/dashboard/index.tsx)
+[Build NDE](https://github.com/ankhov/NDE#сборка-из-исходников)　·　[Go scheduler](https://github.com/ankhov/NDE/blob/main/internal/scheduler/scheduler.go)　·　[Incident analysis](https://github.com/ankhov/NDE/blob/main/frontend/src/features/diagnostics/episodes.ts)
